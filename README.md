@@ -60,7 +60,15 @@ Task-Management-System/
 ├── README.md
 └── server.js
 ```
+## Live API Deployment
 
+**Live API URL:** https://task-management-milestone-3.onrender.com
+
+**Deployment Platform:** Render
+
+**Database:** MongoDB Atlas
+
+**Health Check:** https://task-management-milestone-3.onrender.com/
 ## Installation and Setup
 
 ### 1. Clone the repository
