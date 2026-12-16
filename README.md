@@ -1,3 +1,6 @@
+<img width="1837" height="751" alt="Screenshot 2026-12-16 212238" src="https://github.com/user-attachments/assets/ae89cd3a-f4b5-4a8c-b1ca-53c7e13c7e1a" />
+<img width="1827" height="778" alt="Screenshot 2026-12-16 212309" src="https://github.com/user-attachments/assets/3218f787-0b8e-499a-8f92-b4dbe5006577" />
+
 # Task Management System – Milestone 3
 
 A RESTful Task Management API built using **Node.js, Express.js, MongoDB and Mongoose**. This project allows users to create, retrieve, update, delete, search, filter and sort tasks through REST API endpoints.
