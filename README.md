@@ -1,5 +1,6 @@
-<img width="1837" height="751" alt="Screenshot 2026-12-16 212238" src="https://github.com/user-attachments/assets/ae89cd3a-f4b5-4a8c-b1ca-53c7e13c7e1a" />
-<img width="1827" height="778" alt="Screenshot 2026-12-16 212309" src="https://github.com/user-attachments/assets/3218f787-0b8e-499a-8f92-b4dbe5006577" />
+<img width="1917" height="973" alt="image" src="https://github.com/user-attachments/assets/ff61b7e8-10cc-44f9-861d-629910d8b93c" />
+<img width="1877" height="911" alt="Screenshot 2026-12-22 121917" src="https://github.com/user-attachments/assets/8c203a98-e952-49bc-baf7-92b5818a1e52" />
+<img width="1877" height="972" alt="image" src="https://github.com/user-attachments/assets/97bf7990-f808-4c2e-adeb-c0c9c3c38369" />
 
 # Task Management System – Milestone 3
 
